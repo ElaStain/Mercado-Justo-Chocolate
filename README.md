@@ -35,16 +35,16 @@ Este proyecto se centra en:
 * Pandas
 * Matplotlib / Seaborn
 * Scikit-learn
-* (Opcional: agregar TensorFlow, Prophet, etc. si los usan)
+* Prophet
 
 ---
 
 ## 👥 Equipo
 
-* **Arroyo Soriano Ana Karen** – `@profile`
-* **Mancha Figueroa Priscila Pamela** – `@profile`
-* **Polo Alonzo Roberto Isaac** – `@profile`
-* **Porras Alanis Ana Karen** – `@profile`
+* **Arroyo Soriano Ana Karen** 
+* **Mancha Figueroa Priscila Pamela** 
+* **Polo Alonzo Roberto Isaac** 
+* **Porras Alanis Ana Karen** 
 
 ---
 
