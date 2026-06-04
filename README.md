@@ -1,4 +1,4 @@
-# 🌱 Mercado Justo
+# Mercado Justo
 
 ### Análisis y Predicción de Precios del Cacao y Chocolate
 
@@ -8,7 +8,7 @@ Este trabajo surge como parte del **Proyecto Prototípico de 5º semestre de la 
 
 ---
 
-## 🎯 Objetivos
+## Objetivos
 
 * Analizar el comportamiento histórico de los precios del cacao
 * Identificar patrones, tendencias y posibles variables influyentes
@@ -17,7 +17,7 @@ Este trabajo surge como parte del **Proyecto Prototípico de 5º semestre de la 
 
 ---
 
-## 📊 Alcance del proyecto
+## Alcance del proyecto
 
 Este proyecto se centra en:
 
@@ -28,7 +28,7 @@ Este proyecto se centra en:
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+## Tecnologías utilizadas
 
 * Python
 * NumPy
@@ -39,7 +39,7 @@ Este proyecto se centra en:
 
 ---
 
-## 👥 Equipo
+## Equipo
 
 * **Arroyo Soriano Ana Karen** 
 * **Mancha Figueroa Priscila Pamela** 
@@ -48,13 +48,13 @@ Este proyecto se centra en:
 
 ---
 
-## 🚀 Estado del proyecto
+## Estado del proyecto
 
 🔧 En desarrollo – Prototipo académico
 
 ---
 
-## 💡 Visión a futuro
+## Visión a futuro
 
 Se busca que este proyecto evolucione hacia una herramienta que permita:
 
